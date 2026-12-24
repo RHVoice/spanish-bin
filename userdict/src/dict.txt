@@ -8,6 +8,10 @@ home=joum
 chels(ea=i)
 (chr=cr)istian
 (chr=cr)istina
+
+; we probably would need an x-sampa transcription for /ae/, but since we don't have bilingual voices (English+Spanish), we simply define it with the plain Spanish vowel /e/.
+xmas=exmas
+
 w(i=í)ndow{,s}
 high=jai
 tw(it=í)ter
