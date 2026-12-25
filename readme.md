@@ -22,4 +22,4 @@ If so, these variants will be available by branches of this repository.
 
 ## Minimum required version
 
-As of 25th december 2026, this Spanish language module requires RHVoice 1.18.x as minimum to work properly. You can [grab the latest open source version through the websyte](https://rhvoice.org/installation/) or [take a look at the plus version for WIndows](https://rhvoice.com/microsoft).
+As of 25th december 2026, this Spanish language module requires RHVoice 1.18.x as minimum to work properly. You can [grab the latest open source version through the websyte](https://rhvoice.org/installation/), or [take a look at the plus version for Windows](https://rhvoice.com/microsoft).
