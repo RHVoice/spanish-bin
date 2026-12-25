@@ -19,3 +19,7 @@ If so, these variants will be available by branches of this repository.
 - [Extra] [SAPM](https://www.tumblr.com/rhvoice-ec/774835280946528256/our-spanish-implementations-using-sentence-based) (Sentence-Aware Prosody Modelling): It correctly interprets prosody of Spanish words that have more than one context, and a context handles a different accentuation or stress. Rich prosody ensured, and improves experience for screen reader users.
 - [Extra] Special skills to handle initialisms (AKA **siglas** in Spanish): This integrates special rules, especially in tokenization, to interpret initialisms as letter sequences in an efficient way.
   - Examples: NVDA, CNE, ADN.
+
+## Minimum required version
+
+As of 25th december 2026, this Spanish language module requires RHVoice 1.18.x as minimum to work properly. You can [grab the latest open source version through the websyte](https://rhvoice.org/installation/) or [take a look at the plus version for WIndows](https://rhvoice.com/microsoft).
